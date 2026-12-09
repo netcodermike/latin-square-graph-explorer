@@ -25,3 +25,5 @@ Inspired by Michael John Harris’s graduate proseminar, *On the Existence of Tr
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+Select a grid symbol to highlight its row–column edge. Set **Edge focus** to **All edges of selected symbol** to see the entire same-symbol matching.
