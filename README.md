@@ -11,7 +11,7 @@ Trace grid symbols as colored edges between rows and columns.
 Serve the repository with Python 3, then open http://127.0.0.1:8000/ in a current browser.
 
 ```sh
-python -m http.server 8000 --bind 127.0.0.1
+python serve.py
 ```
 
 Start with the provided example. Adjust the controls and select **Update** to recompute. Sliders refresh the result as you move them.
@@ -27,3 +27,11 @@ Inspired by Michael John Harris’s graduate proseminar, *On the Existence of Tr
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
 
 Select a grid symbol to highlight its row–column edge. Set **Edge focus** to **All edges of selected symbol** to see the entire same-symbol matching.
+
+## Matching conflicts by row
+
+Inspect each row after releasing its matched edge. Count legal replacements that preserve the other rows, columns and symbols.
+
+Run `node --test insight.test.mjs` for additional checks.
+
+![Example of the new controls](docs/study.webp)
